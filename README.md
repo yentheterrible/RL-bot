@@ -1,39 +1,20 @@
 # RL-bot
 
-A Python experiment in autonomous Rocket League bot behavior using the RLBot framework. The bot configuration describes predictive intercept mathematics and steering control as areas of development.
+A small Rocket League bot experiment using Python and RLBot 1.x. The main areas of interest are ball prediction and steering.
 
-## Requirements
+## Running locally
 
-- Python compatible with RLBot 1.x
-- Rocket League and a supported local RLBot environment
-- Dependencies in [requirements.txt](requirements.txt)
-
-## Local development
-
-Use a dedicated virtual environment, then install the dependencies:
+Use a virtual environment with a compatible Python version.
 
 ```sh
 python -m pip install -r requirements.txt
 python run_gui.py
 ```
 
-The GUI supports arranging local bot matches. Use the project only in supported offline or explicitly permitted bot environments.
+The RLBot GUI can be used to set up local matches. This project is for offline or otherwise permitted bot environments.
 
-## Structure
+The bot and its strategy are in [src/](src/), with match configuration in [rlbot.cfg](rlbot.cfg) and training material in [training/](training/).
 
-| Path | Purpose |
-| :--- | :--- |
-| `src/bot.py` | Bot implementation. |
-| `src/strategy.py` | Strategy logic. |
-| `src/math_helpers.py` | Mathematical utilities. |
-| `src/bot.cfg` | Bot metadata and configuration. |
-| `rlbot.cfg` | Local match configuration. |
-| `training/` | Training materials. |
-| `run_gui.py` | RLBot GUI entry point. |
-| `run.py` | Runner with dependency upgrade logic. |
+Current Rocket League and RLBot compatibility hasn't been checked recently.
 
-## Status
-
-Experimental. Match performance and current runtime compatibility have not been independently revalidated.
-
-See [LICENSE](LICENSE) for usage terms.
+[MIT license](LICENSE)
