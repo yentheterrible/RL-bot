@@ -15,6 +15,15 @@ The RLBot GUI can be used to set up local matches. `python run.py` starts the ma
 
 The bot and its strategy are in [src/](src/), with match configuration in [rlbot.cfg](rlbot.cfg) and training material in [training/](training/).
 
-Current Rocket League and RLBot compatibility hasn't been checked recently.
+## Tests
+
+The math tests run without Rocket League or RLBot installed:
+
+```sh
+cd src
+python -m unittest discover -s ../tests
+```
+
+The training exercises need a local game and RLBot. Current game compatibility has not been checked recently.
 
 [MIT license](LICENSE)

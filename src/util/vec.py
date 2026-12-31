@@ -1,7 +1,8 @@
 import math
-from typing import Union
+from typing import TYPE_CHECKING, Union
 
-from rlbot.utils.structures.game_data_struct import Vector3
+if TYPE_CHECKING:
+    from rlbot.utils.structures.game_data_struct import Vector3
 
 
 class Vec3:
