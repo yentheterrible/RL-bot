@@ -4,12 +4,14 @@ A small Rocket League bot experiment using Python and RLBot 1.x. The main areas 
 
 ## Running locally
 
-Create and activate a virtual environment with a Python version compatible with RLBot 1.x. On Windows, `setup.bat` creates `.venv` and installs dependencies.
+On Windows, `setup.bat` creates `.venv` and installs the dependencies:
 
-```sh
-python -m pip install -r requirements.txt
-python run_gui.py
+```bat
+setup.bat
+.venv\Scripts\python.exe run_gui.py
 ```
+
+For manual setup, use a Python version compatible with RLBot 1.x, activate a virtual environment and install `requirements.txt`.
 
 The RLBot GUI can be used to set up local matches. `python run.py` starts the match configured in `rlbot.cfg`. Neither runner nor bot installs packages during a match. This project is for offline or otherwise permitted bot environments.
 
@@ -17,7 +19,7 @@ The bot and its strategy are in [src/](src/), with match configuration in [rlbot
 
 ## Tests
 
-The math tests run without Rocket League or RLBot installed:
+The math tests run without Rocket League or RLBot installed. CI checks them with Python 3.12:
 
 ```sh
 cd src
