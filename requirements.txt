@@ -1,6 +1,5 @@
 rlbot==1.*
 rlbot_gui
 rlbottraining
-
-# avoid scaring people
-pip
+numpy
+scipy

@@ -1,14 +1,3 @@
-import sys
-import subprocess
-
-# Self-installing dependency bootstrap
-for library in ["rlbot", "numpy", "scipy"]:
-    try:
-        __import__(library)
-    except ImportError:
-        print(f"[*] Package missing. Automatically deploying {library} environment...")
-        subprocess.check_call([sys.executable, "-m", "pip", "install", library, "--quiet"])
-
 import math
 from typing import Optional
 

@@ -1,7 +1,10 @@
 @echo off
-title yenth setup
-echo checking dependencies...
-cd src
-python bot.py
-echo setup complete. load this folder into rlbotgui to play.
-pause
+setlocal
+cd /d "%~dp0"
+if not exist ".venv\Scripts\python.exe" (
+    python -m venv .venv
+    if errorlevel 1 exit /b 1
+)
+".venv\Scripts\python.exe" -m pip install -r requirements.txt
+if errorlevel 1 exit /b 1
+echo Setup complete. Run .venv\Scripts\python.exe run_gui.py for local matches.
